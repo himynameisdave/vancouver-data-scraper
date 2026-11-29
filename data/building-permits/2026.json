@@ -48,8 +48,8 @@
   {
     "permitnumber": "BP-2019-04569",
     "permitnumbercreateddate": "2019-10-09",
-    "issuedate": "2026-10-09",
-    "permitelapseddays": 2557,
+    "issuedate": "2026-05-08",
+    "permitelapseddays": 2403,
     "projectvalue": 95000000.0,
     "typeofwork": "New Building",
     "address": "1650 CLARK DRIVE, Vancouver, BC",
@@ -64,10 +64,10 @@
       "Retail Uses"
     ],
     "specificusecategory": [
-      "Detoxification Centre",
       "Parking Garage",
-      "Dwelling Unit",
+      "Detoxification Centre",
       "Retail Store",
+      "Dwelling Unit",
       "Group Residence"
     ],
     "buildingcontractor": "Chandos Construction",
@@ -85,10 +85,51 @@
       },
       "properties": {}
     },
-    "yearmonth": "2026-10",
+    "yearmonth": "2026-05",
     "geo_point_2d": {
       "lon": -123.077271,
       "lat": 49.2700655
+    }
+  },
+  {
+    "permitnumber": "BP-2019-05758",
+    "permitnumbercreateddate": "2019-12-18",
+    "issuedate": "2026-02-12",
+    "permitelapseddays": 2248,
+    "projectvalue": 0.0,
+    "typeofwork": "Addition / Alteration",
+    "address": "1176 BURNABY STREET, Vancouver, BC V6E 1P1",
+    "projectdescription": "Certified Professional Program - Addition / Alteration - Seismic upgrade to this existing 12 storey residential  rental building (Building 1): to improve the lateral load resistance capacity of the existing building to  70% of the requirements specified in Part 4 of the VBBL No10908, 2014.\nFire alarm upgrade, partial upgrade to high building requirements and to provide provisions  for future installation of emergency generator, fire pump, and sprinkler system.\nThe upgrades were outlined on Architectural  (p. A. 2.01) and CC drawings. \n\nRelated to BP-2018-03821\n\nStage 1 (existing tower upgrades only)  issued - 14-Jan-2020.",
+    "permitcategory": null,
+    "applicant": "Michael Meszaros DBA: Pioneer Code Consultants Ltd.",
+    "applicantaddress": "4138 MacDonald Ave\r\nBurnaby, BC  V5G 2Z5",
+    "propertyuse": [
+      "Dwelling Uses",
+      "Parking Uses"
+    ],
+    "specificusecategory": [
+      "Multiple Dwelling",
+      "Parking Garage"
+    ],
+    "buildingcontractor": "Kanin Construction Management Inc",
+    "buildingcontractoraddress": null,
+    "issueyear": "2026",
+    "geolocalarea": "West End",
+    "geom": {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -123.134313,
+          49.280631
+        ],
+        "type": "Point"
+      },
+      "properties": {}
+    },
+    "yearmonth": "2026-02",
+    "geo_point_2d": {
+      "lon": -123.134313,
+      "lat": 49.280631
     }
   },
   {
@@ -167,6 +208,47 @@
     "geo_point_2d": {
       "lon": -123.1382938,
       "lat": 49.2593265
+    }
+  },
+  {
+    "permitnumber": "BP-2021-06825",
+    "permitnumbercreateddate": "2021-11-24",
+    "issuedate": "2026-01-12",
+    "permitelapseddays": 1510,
+    "projectvalue": 8006600.0,
+    "typeofwork": "New Building",
+    "address": "7576 GRANVILLE STREET, Vancouver, BC",
+    "projectdescription": "Certified Professional Program - New Building - This permit has been issued for all site work and below grade facilities, including two levels of common parking for the proposed development:\n\nTo construct a 3-storey Multiple Dwelling consisting of three Buildings: \na 3-storey Multiple Dwelling (North Building) containing six dwelling units, a 3-storey Multiple Dwelling (West Building) containing six dwelling units, and a 3-storey Multiple Dwelling (East Building) containing four 3-storey dwelling units and one 2-storey dwelling, all over one level of parking, having vehicular access from the rear lane.  \n\nStorage garage is designed as a separate building (3.2.1.2.). North and East buildings are designed as one building and connected by exit stair #1.\nTotal Dwelling units = 17.\n\nRefer to BP-2022-02702 for Building 1 (North Building).\nRefer to BP-2022-02703 for Building 2 (West Building).\nRefer to BP-2022-02704 for Building 3 (East Building).\n\nThis permit has been reviewed under the 2019 Vancouver Building By-law (#12511) with amendments effective March 28, 2022.  \nBuilding to be sprinklered to NFPA 13 requirements, as required by 3.2.5.5.(3)(b).\n\nSTAGED CONSTRUCTION\nStage 1 - Excavation and Shoring - issued November 9, 2022\n\nRevision 1 - Change of Geotechnical Engineer of Record, from Ivan Chu, P. Eng. to Read Fenton, P. Eng., effective January 24, 2023. - issued March 8, 2023\n\nStage 2 - Foundation to Grade - issued April 25, 2023\n\nStage 2- Revision #2- 2025-12-14- S.Le\n- Change of Certified Professional from Alex Gannochka, M.A.Sc., P.Eng., CP, RSE to Jack Hui, M.Eng., P.Eng., CP. effective November 12th, 2025.\n- Change of Geotechnical Engineer of Record from Read Fenton, P.Eng. to Matt Kokan, P.Eng effective August 19th, 2025.\n\nStage 3 - Superstructure Only- 2026-01-08- S.Le\nRefer to DP minor amendment DP-2025-00498.\n\nStage 4- Full Construction- 2026-02-23- S.Le\nChange of Architect of Record to Gwillim Symons, Architect AIBC effective September 8th, 2025.\n\n2026-04-16- Engineering Judgements accepted.",
+    "permitcategory": null,
+    "applicant": "Jack Hui DBA: Pontem Group",
+    "applicantaddress": "Suite 309 – 63 W 6th Avenue\r\nVancouver, BC  V5Y 1K2",
+    "propertyuse": [
+      "Dwelling Uses",
+      "Parking Uses"
+    ],
+    "specificusecategory": [
+      "Multiple Dwelling",
+      "Parking Garage"
+    ],
+    "buildingcontractor": "Landa Global Properties Ltd",
+    "buildingcontractoraddress": "200 BURRARD ST  \r\nUnit 1550\r\nVancouver, BC  V6C 3L6",
+    "issueyear": "2026",
+    "geolocalarea": "Marpole",
+    "geom": {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -123.1401507,
+          49.2168943
+        ],
+        "type": "Point"
+      },
+      "properties": {}
+    },
+    "yearmonth": "2026-01",
+    "geo_point_2d": {
+      "lon": -123.1401507,
+      "lat": 49.2168943
     }
   },
   {
@@ -326,10 +408,49 @@
     }
   },
   {
+    "permitnumber": "BP-2022-03480",
+    "permitnumbercreateddate": "2022-07-08",
+    "issuedate": "2026-07-24",
+    "permitelapseddays": 1477,
+    "projectvalue": 17500000.0,
+    "typeofwork": "New Building",
+    "address": "1406 E 28TH AVENUE, Vancouver, BC V5N 2X4",
+    "projectdescription": "Certified Professional Program - New Building - To construct a multi-family dwelling building consisting of one combustible 6-storey building on top of a 1-level non-combustible underground parkade with 69 single-level dwelling units from Levels 1-6 and 10 two-storey Live-Work units on Levels 1-2 separated from multi-family dwellings with a green roof. An outdoor amenity is provided on the occupied roof.\n\nVBBL 2019 - NFPA 13 -  Radio antenna is required. \n\nStage 1 - Excavation, Shoring & Plies/Shotcretes issued on Dec. 3, 2025.\nRev# 1 (July 17, 2026) - Shoring changes with two Geotechnical Engineers (see letters for their work).\n\nStage 2 - Foundation to Grade issued on July 24, 2026. \nRev# 2 (Oct. 9, 2026) - Arch/CRP change from Amela Brudar (outgoing - Aug. 11, 2026) to Thomas Lee ( incoming - Aug. 11, 2026). \n\nStage 3 - Full Construction issued on _________.",
+    "permitcategory": null,
+    "applicant": "Lisa Fang DBA: Pontem Group",
+    "applicantaddress": "Suite 309 - 63 West 6th Avenue\r\nVancouver, BC  V5Y 1K2",
+    "propertyuse": [
+      "Dwelling Uses"
+    ],
+    "specificusecategory": [
+      "Multiple Dwelling"
+    ],
+    "buildingcontractor": "ORION COMMERCIAL CONSTRUCTION LTD.",
+    "buildingcontractoraddress": "19923 80A Avenue  \r\nUnit 105\r\nLangley , BC  V2Y 0E2",
+    "issueyear": "2026",
+    "geolocalarea": "Kensington-Cedar Cottage",
+    "geom": {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -123.0758552,
+          49.2452487
+        ],
+        "type": "Point"
+      },
+      "properties": {}
+    },
+    "yearmonth": "2026-07",
+    "geo_point_2d": {
+      "lon": -123.0758552,
+      "lat": 49.2452487
+    }
+  },
+  {
     "permitnumber": "BP-2022-05268",
     "permitnumbercreateddate": "2022-11-22",
-    "issuedate": "2026-10-27",
-    "permitelapseddays": 1435,
+    "issuedate": "2026-04-22",
+    "permitelapseddays": 1247,
     "projectvalue": 59081257.33,
     "typeofwork": "New Building",
     "address": "315 MAIN STREET, Vancouver, BC V6A 2S9",
@@ -364,7 +485,7 @@
       },
       "properties": {}
     },
-    "yearmonth": "2026-10",
+    "yearmonth": "2026-04",
     "geo_point_2d": {
       "lon": -123.0997386,
       "lat": 49.2819805
@@ -1364,88 +1485,6 @@
     "geo_point_2d": null
   },
   {
-    "permitnumber": "BP-2024-00444",
-    "permitnumbercreateddate": "2024-02-07",
-    "issuedate": "2026-06-02",
-    "permitelapseddays": 846,
-    "projectvalue": 0.0,
-    "typeofwork": "New Building",
-    "address": "5020 ASH STREET, Vancouver, BC",
-    "projectdescription": "Certified Professional Program - New Building - To construct Building 1 ( West) . This is a 4 storey non combustible  residential  building containing 35 residential units on top of common 2 level underground parkade. \n\nfor full project description refer to BP-2023-04052. \n\n\nStage I  (E &S)  issued - 27-Sep-2024\nStage II (Full permit) - issued 19-Aug-25",
-    "permitcategory": null,
-    "applicant": "Kai Mikkelsen DBA: Thorson Consulting CP",
-    "applicantaddress": "2015 Main Street\r\nThorson Consulting Ltd.\r\nVancouver, BC  V5T3C2",
-    "propertyuse": [
-      "Dwelling Uses",
-      "Parking Uses"
-    ],
-    "specificusecategory": [
-      "Parking Garage",
-      "Multiple Dwelling"
-    ],
-    "buildingcontractor": "ETRO CONSTRUCTION LIMITED",
-    "buildingcontractoraddress": "460 NANAIMO ST  \r\nVancouver, BC  V5L 4W3",
-    "issueyear": "2026",
-    "geolocalarea": "South Cambie",
-    "geom": {
-      "type": "Feature",
-      "geometry": {
-        "coordinates": [
-          -123.1184519,
-          49.2389057
-        ],
-        "type": "Point"
-      },
-      "properties": {}
-    },
-    "yearmonth": "2026-06",
-    "geo_point_2d": {
-      "lon": -123.1184519,
-      "lat": 49.2389057
-    }
-  },
-  {
-    "permitnumber": "BP-2024-00445",
-    "permitnumbercreateddate": "2024-02-07",
-    "issuedate": "2026-06-02",
-    "permitelapseddays": 846,
-    "projectvalue": 0.0,
-    "typeofwork": "New Building",
-    "address": "5080 ASH STREET, Vancouver, BC",
-    "projectdescription": "Certified Professional Program - New Building - To construct Building 2 (Middle) . This is a 5 storey noncombustible  residential  building containing 34 residential units  on top of common 2 level underground parkade. \n\nFor full project description refer to BP-2023-04052. \n\nStage I (E & S) issued - 27-Sep-2024. \nStage II (Full permit) - issued 19-Aug-25",
-    "permitcategory": null,
-    "applicant": "Kai Mikkelsen DBA: Thorson Consulting CP",
-    "applicantaddress": "2015 Main Street\r\nThorson Consulting Ltd.\r\nVancouver, BC  V5T3C2",
-    "propertyuse": [
-      "Dwelling Uses",
-      "Parking Uses"
-    ],
-    "specificusecategory": [
-      "Multiple Dwelling",
-      "Parking Garage"
-    ],
-    "buildingcontractor": "ETRO CONSTRUCTION LIMITED",
-    "buildingcontractoraddress": "460 NANAIMO ST  \r\nVancouver, BC  V5L 4W3",
-    "issueyear": "2026",
-    "geolocalarea": "South Cambie",
-    "geom": {
-      "type": "Feature",
-      "geometry": {
-        "coordinates": [
-          -123.1182026,
-          49.2386806
-        ],
-        "type": "Point"
-      },
-      "properties": {}
-    },
-    "yearmonth": "2026-06",
-    "geo_point_2d": {
-      "lon": -123.1182026,
-      "lat": 49.2386806
-    }
-  },
-  {
     "permitnumber": "BP-2024-00960",
     "permitnumbercreateddate": "2024-03-15",
     "issuedate": "2026-08-28",
@@ -1608,47 +1647,6 @@
     }
   },
   {
-    "permitnumber": "BP-2024-01762",
-    "permitnumbercreateddate": "2024-05-15",
-    "issuedate": "2026-09-04",
-    "permitelapseddays": 842,
-    "projectvalue": 63730000.0,
-    "typeofwork": "New Building",
-    "address": "1290 HORNBY STREET, Vancouver, BC V6Z 1W2",
-    "projectdescription": "Certified Professional Program - New Building - To construct a 35-storey mixed-use building consisting of:\n  1st storey - 3 CRUs (shell only); residential lobby, rental office & storage room\n  2nd storey - 2 dwelling units; storage rooms; indoor amenity rooms\n  3rd to 35th storeys - 222 dwelling units; outdoor amenity on Level 7\n\nall over 6 levels of underground parking accessed from the lane.\n\nNotes:\n1. This permit has been reviewed under the provisions of the VBBL 2019.\n2. A radio antenna system is required.\n\nSTAGED CONSTRUCTION\nSTAGE I: Excavation & Shoring - BP before DP (S.Yoo)\nISSUED: Mar. 13, 2025\n\nSTAGE II: Foundations to Grade, excluding Level 1 Floor Slab, but including Deletion of One Parking Level per DPMA DP-2025-00657 (S.Yoo)\nISSUED: Dec. 5, 2025\n\nSTAGE III: Full Structure from Level 1 Floor Slab (Structural Only); Revisions to the building, including deletion of Cultural Amenity Space, per DPMA DP-2025-01042 (S.Yoo)\nISSUED: Sept. 4, 2026\n\nREVISION I: Revisions to Stage 2 BP Structural Drawings (S.Yoo)\nISSUED: Sept. 22, 2026\n\nSTAGE IV: Full Construction - In review",
-    "permitcategory": null,
-    "applicant": "Barry Thorson DBA: Certified Professional",
-    "applicantaddress": "769 Roslyn Blvd\r\nNorth Vancouver, BC  V7G 1P4",
-    "propertyuse": [
-      "Dwelling Uses",
-      "Retail Uses"
-    ],
-    "specificusecategory": [
-      "Mixed-Use Residential Building",
-      "Retail Store"
-    ],
-    "buildingcontractor": "WFC Construction Ltd.",
-    "buildingcontractoraddress": "1010 BURRARD ST  \r\nVancouver, BC  V6Z 2R9",
-    "issueyear": "2026",
-    "geolocalarea": "Downtown",
-    "geom": {
-      "type": "Feature",
-      "geometry": {
-        "coordinates": [
-          -123.1293398,
-          49.2772743
-        ],
-        "type": "Point"
-      },
-      "properties": {}
-    },
-    "yearmonth": "2026-09",
-    "geo_point_2d": {
-      "lon": -123.1293398,
-      "lat": 49.2772743
-    }
-  },
-  {
     "permitnumber": "BP-2024-01865",
     "permitnumbercreateddate": "2024-05-24",
     "issuedate": "2026-09-11",
@@ -1729,8 +1727,8 @@
   {
     "permitnumber": "BP-2024-02264",
     "permitnumbercreateddate": "2024-06-18",
-    "issuedate": "2026-10-02",
-    "permitelapseddays": 836,
+    "issuedate": "2026-05-29",
+    "permitelapseddays": 710,
     "projectvalue": 10000000.0,
     "typeofwork": "New Building",
     "address": "7071 OAK STREET, Vancouver, BC V6P 3Z8",
@@ -1759,7 +1757,7 @@
       },
       "properties": {}
     },
-    "yearmonth": "2026-10",
+    "yearmonth": "2026-05",
     "geo_point_2d": {
       "lon": -123.1285897,
       "lat": 49.2219382
@@ -1802,47 +1800,6 @@
     "geo_point_2d": {
       "lon": -123.0363736,
       "lat": 49.258183
-    }
-  },
-  {
-    "permitnumber": "BP-2024-02461",
-    "permitnumbercreateddate": "2024-07-02",
-    "issuedate": "2026-01-09",
-    "permitelapseddays": 556,
-    "projectvalue": 59537000.0,
-    "typeofwork": "New Building",
-    "address": "450 PACIFIC STREET, Vancouver, BC",
-    "projectdescription": "Certified Professional Program - New Building - To construct a new 7-storey wood frame housing development consisting of:\n\n1 storey: four (4)  residential units and parking \n2nd to 7th storeys - 87 residential units\n\nNote: the building contains 91 residential units including studios. \nVBBL 2019. Radio antenna system is to be provided in this building.\nCombustible construction permitted on AL basis- refer to AL-2024-00155.\n\n03-Jun-2025 - Stage 1 (E & S, Foundation to grade)  issued.\n09-Jan-2026  Stage 2  (Full Permit) issued.",
-    "permitcategory": null,
-    "applicant": "Michael Van Blokland DBA: LMDG Building Code Consultant",
-    "applicantaddress": "4th Floor - 780 Beatty Street\r\nVancouver, BC  V6B 2M1",
-    "propertyuse": [
-      "Dwelling Uses",
-      "Parking Uses"
-    ],
-    "specificusecategory": [
-      "Apartment",
-      "Parking Garage"
-    ],
-    "buildingcontractor": "Kindred Construction Ltd",
-    "buildingcontractoraddress": "1486 E PENDER ST  \r\nVancouver, BC  V5L 1V8",
-    "issueyear": "2026",
-    "geolocalarea": "Downtown",
-    "geom": {
-      "type": "Feature",
-      "geometry": {
-        "coordinates": [
-          -123.1271683,
-          49.2730643
-        ],
-        "type": "Point"
-      },
-      "properties": {}
-    },
-    "yearmonth": "2026-01",
-    "geo_point_2d": {
-      "lon": -123.1271683,
-      "lat": 49.2730643
     }
   },
   {
@@ -1946,8 +1903,8 @@
       "Retail Uses"
     ],
     "specificusecategory": [
-      "Retail Store",
       "Community Ctr./Neighbourhood House",
+      "Retail Store",
       "Dwelling Unit"
     ],
     "buildingcontractor": null,
@@ -2205,6 +2162,45 @@
     "geo_point_2d": {
       "lon": -123.0561695,
       "lat": 49.2511989
+    }
+  },
+  {
+    "permitnumber": "BP-2024-03599",
+    "permitnumbercreateddate": "2024-09-13",
+    "issuedate": "2026-07-17",
+    "permitelapseddays": 672,
+    "projectvalue": 130710838.0,
+    "typeofwork": "New Building",
+    "address": "850 SEYMOUR STREET, Vancouver, BC",
+    "projectdescription": "Certified Professional Program - New Building - To construct a 30-storey residential building (hotel) consisting of:\n  1st storey - cafe/bar/lounge with Class 1 cooking operation\n  2nd storey - lounge; restaurant with Class 1 cooking operation (shell only)\n  3rd storey - hospitality suites; gym; administrative offices\n  4th to 28th storeys - hotel suites\n  29th storey - restaurant with Class 1 cooking operation; outdoor amenity\n  30th storey - administrative offices\n\nall over 4 levels of underground parking accessed from the lane.\n\nNotes:\n1. This permit has been reviewed under the provisions of VBBL 2019.\n2. A radio antenna system is required.\n\nSTAGED CONSTRUCTION\nSTAGE I: Excavation & Shoring (S.Yoo)\nISSUED: Mar. 20, 2025\n\nREVISION I: Resolution of Pending Engineering Conditions (S.Yoo)\nISSUED: May 21, 2025\n\nREVISION II: Change in Coordinating Registered Professional (S.Yoo)\nISSUED: Jun. 27, 2025\n\nSTAGE II: Foundation up to Grade  (S.Yoo)\nISSUED: Oct. 8, 2025\n\nSTAGE III: Full Construction; Revisions to the Building’s Interior and Exterior per DPMA DP-2025-00645 (TN for SY)\nISSUED: July 17, 2026\n\nMechanical Review Notes for Commercial Kitchen on L1, L2, L29:\n1.    Class 1 cooking operations (Grease-Laden Vapours).\n2.    Commercial kitchen exhaust system to NFPA 96 (Type 1 hood).",
+    "permitcategory": null,
+    "applicant": "Marc Aguanno DBA: LMDG Building Code Consultants Ltd.",
+    "applicantaddress": "780 Beatty Street\r\n4rth Floor\r\nVancouver, BC  V6B 2M1",
+    "propertyuse": [
+      "Service Uses"
+    ],
+    "specificusecategory": [
+      "Hotel"
+    ],
+    "buildingcontractor": "Metro Can Construction Ltd.",
+    "buildingcontractoraddress": null,
+    "issueyear": "2026",
+    "geolocalarea": "Downtown",
+    "geom": {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -123.1196865,
+          49.280086
+        ],
+        "type": "Point"
+      },
+      "properties": {}
+    },
+    "yearmonth": "2026-07",
+    "geo_point_2d": {
+      "lon": -123.1196865,
+      "lat": 49.280086
     }
   },
   {
@@ -2483,10 +2479,49 @@
     }
   },
   {
+    "permitnumber": "BP-2024-04071",
+    "permitnumbercreateddate": "2024-10-16",
+    "issuedate": "2026-02-26",
+    "permitelapseddays": 498,
+    "projectvalue": 9000000.0,
+    "typeofwork": "New Building",
+    "address": "1270 W 75TH AVENUE, Vancouver, BC",
+    "projectdescription": "Certified Professional Program - New Building - To construct a new 6-storey self storage building (mini-storage warehouse) with associated uncovered and enclosed loading bays and parking on the main floor.  There will also be a customer service office on the main floor.\n\nThis is a CP Process Permit and the applicant is Gordon Richards, Architect AIBC, CP.\n\nNOTES\n1. This permit has been reviewed under the 2019 Vancouver Building By-law (#12511) with amendments effective on July 23, 2024.\n2. The 1st and 2nd storey is an interconnected floor space per 3.2.8.2.(6). An unrated fire separation is proposed \n3. The issuance of this permit is subject to the Archaeological Chance Find Management Procedure (CFMP) for the development of 1270 West 75th Ave and 1289 West 76th Ave, Vancouver (2025) developed by the Musqueam Archaeology Department. All relevant crews conducting ground disturbance activities must have taken the Musqueam Archaeology Department project-specific CFMP training prior-to construction and subsequent management recommendations resulting from ongoing field results during construction must be followed. This may result in amendments to this permit.\n\nSTAGED CONSTRUCTION\nStage 1 - Excavation & Foundation to Grade (Issued November 5, 2025)\n\nStage 2 - Full Construction (Issued February 26, 2026)\n\nRevision #1 - Changes to overhead doors in Level 1 elevator lobby (Under Review)",
+    "permitcategory": null,
+    "applicant": "Gordon Richards DBA: Jensen Hughes Consulting",
+    "applicantaddress": "500 - 1901 ROSSER AVENUE\r\nBURNABY, BC  V5C 6R6",
+    "propertyuse": [
+      "Transportation and Storage Uses"
+    ],
+    "specificusecategory": [
+      "Mini-storage Warehouse"
+    ],
+    "buildingcontractor": "Jacob Bros Construction Inc",
+    "buildingcontractoraddress": "3399 189 St  \r\nSurrey, BC  V3Z 1A7",
+    "issueyear": "2026",
+    "geolocalarea": "Marpole",
+    "geom": {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -123.134051,
+          49.2019246
+        ],
+        "type": "Point"
+      },
+      "properties": {}
+    },
+    "yearmonth": "2026-02",
+    "geo_point_2d": {
+      "lon": -123.134051,
+      "lat": 49.2019246
+    }
+  },
+  {
     "permitnumber": "BP-2024-04072",
     "permitnumbercreateddate": "2024-10-16",
-    "issuedate": "2026-03-31",
-    "permitelapseddays": 531,
+    "issuedate": "2026-01-05",
+    "permitelapseddays": 446,
     "projectvalue": 9000000.0,
     "typeofwork": "New Building",
     "address": "1289 W 76TH AVENUE, Vancouver, BC",
@@ -2515,7 +2550,7 @@
       },
       "properties": {}
     },
-    "yearmonth": "2026-03",
+    "yearmonth": "2026-01",
     "geo_point_2d": {
       "lon": -123.1341811,
       "lat": 49.2015948
@@ -2524,8 +2559,8 @@
   {
     "permitnumber": "BP-2024-04543",
     "permitnumbercreateddate": "2024-11-18",
-    "issuedate": "2026-03-20",
-    "permitelapseddays": 487,
+    "issuedate": "2026-07-07",
+    "permitelapseddays": 596,
     "projectvalue": 31200000.0,
     "typeofwork": "New Building",
     "address": "4631 ARBUTUS STREET, Vancouver, BC",
@@ -2556,7 +2591,7 @@
       },
       "properties": {}
     },
-    "yearmonth": "2026-03",
+    "yearmonth": "2026-07",
     "geo_point_2d": {
       "lon": -123.1534046,
       "lat": 49.2446569
@@ -2760,8 +2795,8 @@
   {
     "permitnumber": "BP-2024-04845",
     "permitnumbercreateddate": "2024-12-04",
-    "issuedate": "2026-01-16",
-    "permitelapseddays": 408,
+    "issuedate": "2026-06-30",
+    "permitelapseddays": 573,
     "projectvalue": 58652000.0,
     "typeofwork": "New Building",
     "address": "5680 HEATHER STREET, Vancouver, BC V5Z 3M4",
@@ -2775,8 +2810,8 @@
       "Service Uses"
     ],
     "specificusecategory": [
-      "Apartment",
       "Restaurant - Class 1",
+      "Apartment",
       "Retail Store"
     ],
     "buildingcontractor": "APG Construction Ltd",
@@ -2794,7 +2829,7 @@
       },
       "properties": {}
     },
-    "yearmonth": "2026-01",
+    "yearmonth": "2026-06",
     "geo_point_2d": {
       "lon": -123.1208316,
       "lat": 49.2341773
@@ -3675,7 +3710,7 @@
     "projectvalue": 144787150.0,
     "typeofwork": "New Building",
     "address": "3380 VANNESS AVENUE, Vancouver, BC V5R 6B8",
-    "projectdescription": "Certified Professional Program - New Building - To construct a new 34-storey mixed-use building containing 679 below market rental dwellings, 6 (six) CRUs (shell)  and a Daycare facility at grade. \nThe building consists of two towers ( 34-storey East Tower and 32-storey West Tower ) with 6-storey podium constructed over 5 levels  below-grade  storage and parking garage. \n\n1. Radio antenna system is required. \n2. This permit has been reviewed under the 2019 Vancouver Building By-law (#12511). \n\nSTAGED CONSTRUCTION:\n19-Mar-2026 - Stage I (E &S) issued.\n\nRevision#1 - In Review \nBP Revision after DPMA (DP-2026-00724); changes to E & S drawings.",
+    "projectdescription": "Certified Professional Program - New Building - To construct a new 34-storey mixed-use building containing 679 below market rental dwellings, 6 (six) CRUs (shell)  and a Daycare facility at grade. \nThe building consists of two towers ( 34-storey East Tower and 32-storey West Tower ) with 6-storey podium constructed over 5 levels  below-grade  storage and parking garage. \n\n1. Radio antenna system is required. \n2. This permit has been reviewed under the 2019 Vancouver Building By-law (#12511). \n\nSTAGED CONSTRUCTION:\n19-Mar-2026 - Stage I (E &S) issued.\n\n27-Nov-2026 - Revision#1 issued.\nBP Revision after DPMA (DP-2026-00724); changes to E & S drawings.",
     "permitcategory": null,
     "applicant": "Tijana Sljivic",
     "applicantaddress": "4th Floor, 780 Beatty St.\r\nVancouver, BC  V6B2M1",
@@ -3795,8 +3830,8 @@
   {
     "permitnumber": "BP-2025-00406",
     "permitnumbercreateddate": "2025-01-29",
-    "issuedate": "2026-03-18",
-    "permitelapseddays": 413,
+    "issuedate": "2026-11-16",
+    "permitelapseddays": 656,
     "projectvalue": 101241900.0,
     "typeofwork": "New Building",
     "address": "3329 W 41ST AVENUE, Vancouver, BC V6N 3E5",
@@ -3827,7 +3862,7 @@
       },
       "properties": {}
     },
-    "yearmonth": "2026-03",
+    "yearmonth": "2026-11",
     "geo_point_2d": {
       "lon": -123.179507,
       "lat": 49.2350742
@@ -3987,47 +4022,6 @@
     "geo_point_2d": {
       "lon": -123.1335472,
       "lat": 49.2618937
-    }
-  },
-  {
-    "permitnumber": "BP-2025-00593",
-    "permitnumbercreateddate": "2025-02-06",
-    "issuedate": "2026-05-26",
-    "permitelapseddays": 474,
-    "projectvalue": 95136000.0,
-    "typeofwork": "New Building",
-    "address": "1088 BURNABY STREET, Vancouver, BC V6E 1N7",
-    "projectdescription": "Certified Professional Program - New Building - To develop a 32-storey apartment containing a total of 300 dwelling units (242 Secured Market Rental and 58 Below Market Rental) all over 4 levels of underground parking, with vehicular access from Maxine Lane.  Level 2 contains indoor amenity, gym, co-working space.  Level 32 contains indoor and outdoor amenity.\n\nThis is a CP Process Permit and the applicant is Jack Hui, M.Eng., P.Eng., CP.\n\nNOTES\n1. This permit has been reviewed under the 2019 Vancouver Building By-law (#12511) with amendments effective on January 1, 2025.\n2. Radio Antenna System is required.\n\nSTAGED CONSTRUCTION\nStage 1 - Excavation & Shoring (Issued September 12, 2025)\n\nStage 2 - Full Construction (Issued May 26, 2026)\n\nRevision 1 (Under Review)\nChanges associated with DPMA DP-2026-00590. Revisions to Levels P4-P1 parking layout, vista room, mechanical rooms, storage rooms. Minor revisions to above grade floor plans.",
-    "permitcategory": null,
-    "applicant": "Jack Hui DBA: Pontem Group",
-    "applicantaddress": "Suite 309 – 63 W 6th Avenue\r\nVancouver, BC  V5Y 1K2",
-    "propertyuse": [
-      "Dwelling Uses",
-      "Retail Uses"
-    ],
-    "specificusecategory": [
-      "Apartment",
-      "Public Bike Share"
-    ],
-    "buildingcontractor": "APG Construction Ltd",
-    "buildingcontractoraddress": "1055 DUNSMUIR ST  \r\nUnit 1100\r\nVancouver, BC  V6B 6A3",
-    "issueyear": "2026",
-    "geolocalarea": "West End",
-    "geom": {
-      "type": "Feature",
-      "geometry": {
-        "coordinates": [
-          -123.1321045,
-          49.2795246
-        ],
-        "type": "Point"
-      },
-      "properties": {}
-    },
-    "yearmonth": "2026-05",
-    "geo_point_2d": {
-      "lon": -123.1321045,
-      "lat": 49.2795246
     }
   },
   {
@@ -4233,7 +4227,7 @@
     "projectvalue": 190000000.0,
     "typeofwork": "New Building",
     "address": "2090 W BROADWAY, Vancouver, BC V6J 1Z4",
-    "projectdescription": "Certified Professional Program - New Building - To construct  a 31-storey mixed-use building with 256 residential units, retail space on the first floor, assembly spaces in the 1st and 2nd storey, all located above a 4 level below grade parkade.\nThis building is pre-designed to accommodate the future Arbutus and Broadway Skytrain station of the Broadway Subway Project. A future  TI Permit Application  is expected  to allow  improvements  within the TransLink Air Space Parcel  for a future Skytrain  station entrance. \n\nThe future Translink Station (separate air space parcel) is separated with a 4 hr. firewall  from the reminder of the building, and will have an initial use as a CRU (shell) at the ground level and a storage use for tenants at P3, P2. The P1 level  is open to below level P2. \n\nNote: The applicant provided a signed and sealed  Memo to respond to the following questions:\n1. Reliance on Arbutus Greenway  Designation as a Street ( Land Tittle Search enclosed)\n2. Clarification on Structural Criteria for Translink Air Space - Normal Category ( the same criteria was accepted for  for  the Broadway & Granville Station (2488  Granville St, BP-2020-01172).\n3. The Future Translink Station ( Translink Air Space)  is structurally supported by the 2090 W Broadway building; therefore the TransLink Airspace Parcel and the 2090 W Broadway building form a single structure/ building  designed to VBBL 2019.  \nNotes:\n\nRadio antenna system is required. \n\nStaged Permit: \n20-Mar-2026 - Stage 1 (E & S) issued.  \nSTAGE II - IN REVIEW \nProposed horizontal kitchen discharge ( at South elevation)\n\n\n11-Aug-2026 - Revision 1 issued\nTo address engineering conditions.  Excavation and shoring works are now authorized. \n\nNOTE: Horizontal  kitchen exhausts  proposed for:\n2090 W Broadway \n2085 W 10th ( Kollel Centre: one al level 1 (facing Greenway ) and one at Level 4 ( facing W 10th )",
+    "projectdescription": "Certified Professional Program - New Building - To construct  a 31-storey mixed-use building with 256 residential units, retail space on the first floor, assembly spaces in the 1st and 2nd storey, all located above a 4 level below grade parkade.\nThis building contains a TransLink Air Space Parcel  (Level 1 to Level P3) separated with a 4 hr. fire separation from the reminder of the building. All spaces within TransLink ASP are included in this Permit: Levels P3, P2 & P1  will have storage use  for tenants in this building and the future station entry at Level 1 is designed as Retail space (Shell). If TransLink is to proceed with future improvements to connect the TransLink Air Space with existing Arbutus Station concourse level, a separate  TI BP application is required.   \n\nNote: The applicant provided a signed and sealed  Memo to respond to the following questions:\n1. Reliance on Arbutus Greenway  Designation as a Street ( Land Tittle Search enclosed)\n2. Clarification on Structural Criteria for Translink Air Space - Normal Category ( the same criteria was accepted for  for  the Broadway & Granville Station (2488  Granville St, BP-2020-01172).\n3. The future Arbutus & W. Broadway Skytrain station is structurally supported by the 2090 W Broadway building; therefore the TransLink Airspace Parcel and the 2090 W Broadway building form a single structure/ building  designed to VBBL 2019.  \n4.Radio antenna system is required. \n\nStaged Permit: \n20-Mar-2026 - Stage 1 (E & S) issued.  \nSTAGE II - IN REVIEW \nProposed horizontal kitchen discharge ( at South elevation)\n\n\n11-Aug-2026 - Revision 1 issued\nTo address engineering conditions.  Excavation and shoring works are now authorized. \n\nNOTE: Horizontal  kitchen exhausts  proposed for:\n2090 W Broadway \n2085 W 10th ( Kollel Centre: one al level 1 (facing Greenway ) and one at Level 4 ( facing W 10th )",
     "permitcategory": null,
     "applicant": "John Bolduc DBA: Jensen Hughes",
     "applicantaddress": "500 - 1901 Rosser Avenue\r\nBurnaby, BC  V5C6R6",
@@ -4243,8 +4237,8 @@
       "Retail Uses"
     ],
     "specificusecategory": [
-      "Public Authority Use",
       "Apartment",
+      "Public Authority Use",
       "Retail Store"
     ],
     "buildingcontractor": null,
@@ -4312,8 +4306,8 @@
   {
     "permitnumber": "BP-2025-01235",
     "permitnumbercreateddate": "2025-03-16",
-    "issuedate": "2026-07-17",
-    "permitelapseddays": 488,
+    "issuedate": "2026-02-20",
+    "permitelapseddays": 341,
     "projectvalue": 51334780.0,
     "typeofwork": "New Building",
     "address": "1058 W 41ST AVENUE, Vancouver, BC V6M 1W8",
@@ -4342,7 +4336,7 @@
       },
       "properties": {}
     },
-    "yearmonth": "2026-07",
+    "yearmonth": "2026-02",
     "geo_point_2d": {
       "lon": -123.1294499,
       "lat": 49.233909
@@ -4541,6 +4535,47 @@
     "geo_point_2d": {
       "lon": -123.1142759,
       "lat": 49.2561197
+    }
+  },
+  {
+    "permitnumber": "BP-2025-01517",
+    "permitnumbercreateddate": "2025-04-01",
+    "issuedate": "2026-11-27",
+    "permitelapseddays": 605,
+    "projectvalue": 25000000.0,
+    "typeofwork": "New Building",
+    "address": "233 E 11TH AVENUE, Vancouver, BC V5T 2C4",
+    "projectdescription": "High Density Housing / Commercial - New Building - To construct a 5-storey, non-combustible, mixed-use residential building containing 45 dwelling units and church/temple uses. Level one includes a canteen room, shrine room, and administrative offices; level five is a meditation hall (interconnected to the fourth floor), with 2 levels of underground parking with vehicular access from the lane; under one tenancy operator of the church/temple.\n\nVBBL 2019 - NFPA 13 - with Radio Antenna.\n\nAL-2025-00170 - Protection of Interconnected Floor Space.\n\nProposed occupant load at the Canteen is 100 people for their church/temple use only; no public customers are permitted per their operation.\n\nCommercial kitchen exhaust system to NFPA 96 (Type 1 hood).",
+    "permitcategory": null,
+    "applicant": "Scott Mitchell DBA: Metric Architecture",
+    "applicantaddress": "671 b Market Hill \r\nVancouver, BC  V6Z 4B5",
+    "propertyuse": [
+      "Dwelling Uses",
+      "Institutional Uses"
+    ],
+    "specificusecategory": [
+      "Church",
+      "Dwelling Unit"
+    ],
+    "buildingcontractor": "GPC DEVELOPMENT LTD.",
+    "buildingcontractoraddress": "1177 W HASTINGS ST  \r\nUnit 2100\r\nVancouver, BC  V6E 2K3",
+    "issueyear": "2026",
+    "geolocalarea": "Mount Pleasant",
+    "geom": {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -123.0998005,
+          49.2613613
+        ],
+        "type": "Point"
+      },
+      "properties": {}
+    },
+    "yearmonth": "2026-11",
+    "geo_point_2d": {
+      "lon": -123.0998005,
+      "lat": 49.2613613
     }
   },
   {
@@ -5138,7 +5173,7 @@
     "projectvalue": 1800000.0,
     "typeofwork": "New Building",
     "address": "2895 W 35TH AVENUE, Vancouver, BC V6N 2M3",
-    "projectdescription": "High Density Housing / Commercial - New Building - To construct a Multiplex Dwelling \"Multiplex\" with a three-story 4-unit building on this site with 4 surface parking carport having vehicular access from the lane. \n\nNote:\n1.0. Application is reviewed under VBBL 2019.\n2.0. Building to be sprinklered to Modified NFPA 13R\n3.0 Building to be converted to strata-title ownership\n4.0 Part 5 Design\n\nRelated to DP-2024-00609",
+    "projectdescription": "High Density Housing / Commercial - New Building - To construct a Multiplex Dwelling \"Multiplex\" with a three-story 4-unit building on this site with 4 surface parking carport having vehicular access from the lane. \n\nNote:\n1.0. Application is reviewed under VBBL 2019.\n2.0. Building to be sprinklered to Modified NFPA 13D\n3.0 Building to be converted to strata-title ownership\n4.0 Part 5 Design\n\nRelated to DP-2024-00609\n\nRevision #2 - M. Aminfard - Nov 27, 2026\n1. Updated sprinkler system to NFPA 13D; removed sprinkler room.\n2. Modified ground floor layout and window openings.\n3. Added rough-ins for future adaptable bathrooms.\n4. Removed additional sprinkler curtains.\n5. Updated building section to match ground floor plan.",
     "permitcategory": null,
     "applicant": "TIMOTHY TSE DBA: Cadlab Design Inc.",
     "applicantaddress": "225-8877 Odlin Cr.\r\nRichmond, BC  V6X 3Z7",
@@ -5289,8 +5324,8 @@
   {
     "permitnumber": "BP-2025-01816",
     "permitnumbercreateddate": "2025-04-15",
-    "issuedate": "2026-02-12",
-    "permitelapseddays": 303,
+    "issuedate": "2026-06-22",
+    "permitelapseddays": 433,
     "projectvalue": 68043369.8,
     "typeofwork": "New Building",
     "address": "8 E BROADWAY, Vancouver, BC V5T 1V6",
@@ -5325,7 +5360,7 @@
       },
       "properties": {}
     },
-    "yearmonth": "2026-02",
+    "yearmonth": "2026-06",
     "geo_point_2d": {
       "lon": -123.1044545,
       "lat": 49.2627293
@@ -5465,8 +5500,8 @@
       "Institutional Uses"
     ],
     "specificusecategory": [
-      "Mixed-Use Residential Building",
-      "Child Day Care Facility"
+      "Child Day Care Facility",
+      "Mixed-Use Residential Building"
     ],
     "buildingcontractor": "ITC BC BUILDERS INC.",
     "buildingcontractoraddress": "564 BEATTY ST  \r\nUnit 800\r\nVancouver, BC  V6B 2L3",
@@ -5545,8 +5580,8 @@
       "Parking Uses"
     ],
     "specificusecategory": [
-      "Apartment",
       "Dwelling Unit",
+      "Apartment",
       "Parking Garage"
     ],
     "buildingcontractor": "Graham Construction and Engineering LP",
@@ -5802,6 +5837,45 @@
     "geo_point_2d": {
       "lon": -123.0922455,
       "lat": 49.2418455
+    }
+  },
+  {
+    "permitnumber": "BP-2025-02296",
+    "permitnumbercreateddate": "2025-05-16",
+    "issuedate": "2026-01-15",
+    "permitelapseddays": 244,
+    "projectvalue": 27382000.0,
+    "typeofwork": "New Building",
+    "address": "3223 LARCH STREET, Vancouver, BC V6L 3G9",
+    "projectdescription": "Certified Professional Program - New Building - To construct a 7-storey building containing 118 market rental units above a one-level below-grade parkade with vehicular access from the lane.\n\nAL - to propose for combustible construction - 3.2.2.50. \nNot a high building.\n\nVBBL 2019 - NFPA 13 - with Radio Antenna.\n\nStage 1 - Excavation, Shoring, and foundation to grade issued on Sept. 25, 2025.\n\nStage 2 - Full Construction issued on Jan. 15, 2026.",
+    "permitcategory": null,
+    "applicant": "Jason Hui",
+    "applicantaddress": "700 West Pender Suite 800\r\nVancouver, BC  V6C 1G8",
+    "propertyuse": [
+      "Dwelling Uses"
+    ],
+    "specificusecategory": [
+      "Apartment"
+    ],
+    "buildingcontractor": "STRAND CONTRACTING LTD.",
+    "buildingcontractoraddress": "650 W GEORGIA STREET  \r\nUnit 2160\r\nVancouver, BC  V6B 4N7",
+    "issueyear": "2026",
+    "geolocalarea": "Arbutus Ridge",
+    "geom": {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -123.1629067,
+          49.2571212
+        ],
+        "type": "Point"
+      },
+      "properties": {}
+    },
+    "yearmonth": "2026-01",
+    "geo_point_2d": {
+      "lon": -123.1629067,
+      "lat": 49.2571212
     }
   },
   {
@@ -9300,8 +9374,8 @@
   {
     "permitnumber": "BP-2025-03260",
     "permitnumbercreateddate": "2025-07-18",
-    "issuedate": "2026-05-19",
-    "permitelapseddays": 305,
+    "issuedate": "2026-02-13",
+    "permitelapseddays": 210,
     "projectvalue": 19000000.0,
     "typeofwork": "New Building",
     "address": "2608 TOLMIE STREET, Vancouver, BC V6R 4C5",
@@ -9332,7 +9406,7 @@
       },
       "properties": {}
     },
-    "yearmonth": "2026-05",
+    "yearmonth": "2026-02",
     "geo_point_2d": {
       "lon": -123.2116631,
       "lat": 49.2635892
@@ -9356,8 +9430,8 @@
       "Retail Uses"
     ],
     "specificusecategory": [
-      "Creative Products Manufacturing",
       "General Office",
+      "Creative Products Manufacturing",
       "Retail Store"
     ],
     "buildingcontractor": "Govan Brown Ltd",
@@ -10012,8 +10086,8 @@
   {
     "permitnumber": "BP-2025-03420",
     "permitnumbercreateddate": "2025-07-30",
-    "issuedate": "2026-03-24",
-    "permitelapseddays": 237,
+    "issuedate": "2026-09-09",
+    "permitelapseddays": 406,
     "projectvalue": 90000000.0,
     "typeofwork": "New Building",
     "address": "590 W 29TH AVENUE, Vancouver, BC V5Z 2H7",
@@ -10043,7 +10117,7 @@
       },
       "properties": {}
     },
-    "yearmonth": "2026-03",
+    "yearmonth": "2026-09",
     "geo_point_2d": {
       "lon": -123.1183364,
       "lat": 49.2449238
@@ -10429,8 +10503,8 @@
   {
     "permitnumber": "BP-2025-03466",
     "permitnumbercreateddate": "2025-08-01",
-    "issuedate": "2026-07-27",
-    "permitelapseddays": 360,
+    "issuedate": "2026-02-20",
+    "permitelapseddays": 203,
     "projectvalue": 105000000.0,
     "typeofwork": "New Building",
     "address": "1738 W 11TH AVENUE, Vancouver, BC V6J 2C3",
@@ -10461,7 +10535,7 @@
       },
       "properties": {}
     },
-    "yearmonth": "2026-07",
+    "yearmonth": "2026-02",
     "geo_point_2d": {
       "lon": -123.144398,
       "lat": 49.2617603
@@ -10796,8 +10870,8 @@
       "Service Uses"
     ],
     "specificusecategory": [
-      "Restaurant - Class 1",
-      "Club"
+      "Club",
+      "Restaurant - Class 1"
     ],
     "buildingcontractor": null,
     "buildingcontractoraddress": null,
@@ -11018,8 +11092,8 @@
   {
     "permitnumber": "BP-2025-03594",
     "permitnumbercreateddate": "2025-08-12",
-    "issuedate": "2026-10-02",
-    "permitelapseddays": 416,
+    "issuedate": "2026-02-25",
+    "permitelapseddays": 197,
     "projectvalue": 32000000.0,
     "typeofwork": "New Building",
     "address": "2553 HIGHBURY STREET, Vancouver, BC",
@@ -11050,7 +11124,7 @@
       },
       "properties": {}
     },
-    "yearmonth": "2026-10",
+    "yearmonth": "2026-02",
     "geo_point_2d": {
       "lon": -123.187856,
       "lat": 49.2639086
@@ -12164,7 +12238,7 @@
     "projectvalue": 99910000.0,
     "typeofwork": "New Building",
     "address": "522 MALKIN AVENUE, Vancouver, BC",
-    "projectdescription": "Certified Professional Program - New Building - To construct a 21-storey mixed use residential building with 14 CRUs Level 1, 319 secured market rental dwelling units on Levels 2 to 20, indoor and outdoor amenity on Levels 7 and 21, all over 2 levels of underground parking, with vehicular access from Malkin Avenue.\n\nThis is a CP Process Permit and the applicant is Jun Kim, P.Eng., CP\n\nNOTES\n1. This permit has been reviewed under the 2019 Vancouver Building By-law (#12511) with amendments effective on July 1, 2025.\n2. Radio Antenna System is required.\n3. Ground floor CRUs are provided with horizontal kitchen exhaust duct and/or louver rough-ins. All future kitchen exhaust will require an ecology unit to be provided.\n\nSTAGED CONSTRUCTION\nStage 1 - Excavation & Shoring (Issued March 19, 2026)\n\nRevision 1 - Change of CP from Jason Hui to Jun Kim, effective March 24, 2026 (Issued April 8, 2026)\n\nStage 2 - Foundation to Grade (Issued July 22, 2026)\n\nRevision 2 - Updated project description to match DPMA DP-2026-00329. Reduced number of dwelling units from 321 to 319 and converted previous L1 Cultural Amenity Space to CRUs (Issued August 10, 2026)\n\nStage 3 - Full Construction (Issued November 26, 2026)",
+    "projectdescription": "Certified Professional Program - New Building - To construct a 21-storey mixed use residential building with 14 CRUs Level 1, 319 secured market rental dwelling units on Levels 2 to 20, indoor and outdoor amenity on Levels 7 and 21, all over 2 levels of underground parking, with vehicular access from Malkin Avenue.\n\nThis is a CP Process Permit and the applicant is Jun Kim, P.Eng., CP\n\nNOTES\n1. This permit has been reviewed under the 2019 Vancouver Building By-law (#12511) with amendments effective on July 1, 2025.\n2. Radio Antenna System is required.\n3. Ground floor CRUs are provided with horizontal kitchen exhaust duct and/or louver rough-ins. All future kitchen exhaust will require an ecology unit to be provided.\n\nSTAGED CONSTRUCTION\nStage 1 - Excavation & Shoring (Issued March 19, 2026)\n\nRevision 1 - Change of CP from Jason Hui to Jun Kim, effective March 24, 2026 (Issued April 8, 2026)\n\nStage 2 - Foundation to Grade (Issued July 22, 2026)\n\nRevision 2 - Updated project description to match DPMA DP-2026-00329. Reduced number of dwelling units from 321 to 319 and converted previous L1 Cultural Amenity Space to CRUs (Issued August 10, 2026)\n\nStage 3 - Full Construction (Pending DCL payment for DPMA)",
     "permitcategory": null,
     "applicant": "Jun Hyung Kim DBA: GHL Consultants, a part of J.S. Held",
     "applicantaddress": "700 West Pender Street\r\nSuite 800\r\nVancouver, BC  V6C 1G8",
@@ -12441,7 +12515,7 @@
     "projectvalue": 2000000.0,
     "typeofwork": "New Building",
     "address": "4093 W 18TH AVENUE, Vancouver, BC V6S 1B9",
-    "projectdescription": "Low Density Housing - New Building - To construct a Multiple Dwelling \"Multiplex\" with a three-storey two-unit Passive House front building. \n\n1. Mechanical unit proposed – Exterior component located on roof deck\n2. HRV unit proposed – Located in third-floor mechanical room\n3. Schedule B: (H.S.Saini) P.Eng (604-614-9959) Architectural\n4. Schedule B: (A.Taranenko) P.Eng (778-246-1683) Structural & Geotechnical\n5. Schedule B: (G.S.Khaira) P.Eng (604-518-4594) Geotechnical\n6. HPO: Residential Builder – Lanefab Design Build Ltd.\n\nNote: This is a 3-storey building pursuant to the Zoning and Development By-Law\n\nNote: The entire building to be sprinklered to 2 x NFPA 13D \n\nAddress Information:\nBuilding 1 (front) (south)  \n#1-4093 W 18th Av - One Dwelling Unit (south side 1st-3nd floors)\n#2-4093 W 18th Av - One Dwelling Unit (north side 1st-3nd floors)\n\nAddress and suite numbers assigned as per approved plans for Fire and Emergency response. The address number is to be posted on the building to be visible from the street and the suite numbers are to be posted at the suite entries in accordance with the Building By-law prior to final inspection.\n\n***This permit is issued under the VBBL 2019, with updated energy requirements as per bylaw # 12997 effective Jan 01, 2022.***",
+    "projectdescription": "Low Density Housing - New Building - To construct a Multiple Dwelling \"Multiplex\" with a three-storey two-unit PASSIVE House front building. \n\n1. Mechanical unit proposed – Exterior component located on roof deck\n2. HRV unit proposed – Located in third-floor mechanical room\n3. Schedule B: (H.S.Saini) P.Eng (604-614-9959) Architectural\n4. Schedule B: (A.Taranenko) P.Eng (778-246-1683) Structural & Geotechnical\n5. Schedule B: (G.S.Khaira) P.Eng (604-518-4594) Geotechnical\n6. HPO: Residential Builder – Lanefab Design Build Ltd.\n\nNote: This is a 3-storey building pursuant to the Zoning and Development By-Law\n\nNote: The entire building to be sprinklered to 2 x NFPA 13D \n\nAddress Information:\nBuilding 1 (front) (south)  \n#1-4093 W 18th Av - One Dwelling Unit (south side 1st-3nd floors)\n#2-4093 W 18th Av - One Dwelling Unit (north side 1st-3nd floors)\n\nAddress and suite numbers assigned as per approved plans for Fire and Emergency response. The address number is to be posted on the building to be visible from the street and the suite numbers are to be posted at the suite entries in accordance with the Building By-law prior to final inspection.\n\n***This permit is issued under the VBBL 2019, with updated energy requirements as per bylaw # 12997 effective Jan 01, 2022.***",
     "permitcategory": "New Build - Low Density Housing",
     "applicant": "Bryn Davidson DBA: Lanefab",
     "applicantaddress": "3728 Commercial St\r\nVancouver, BC  V5N 4G2",
@@ -16267,7 +16341,7 @@
     "projectdescription": "Direct to Inspections - Addition / Alteration - #1106\r\nInterior alterations to improve unit 1106 in the multiple dwelling building on this site.\r\n\r\nOK for DTI per D. Langevin October 22, 2025\r\n\r\nNote separate mechanical permit required for heat Pump unit.\r\n\r\nSchedule B Architectural for wall penetrations for heat pump only provide by Brian Billingsley 604.714.1633",
     "permitcategory": "Renovation - Residential - Lower Complexity",
     "applicant": "Michael Elliston DBA: Hammerhead Consulting Inc.",
-    "applicantaddress": "2023 W 36th Ave \r\nVancouver, BC  V6M 1L1",
+    "applicantaddress": "1383 Marinaside Crescent #805\r\nVancouver, BC  V6Z 2W9",
     "propertyuse": [
       "Dwelling Uses"
     ],
@@ -16935,8 +17009,8 @@
       "Dwelling Uses"
     ],
     "specificusecategory": [
-      "Duplex",
-      "Lock -off Unit"
+      "Lock -off Unit",
+      "Duplex"
     ],
     "buildingcontractor": "Bhullar Excavating and Demolition",
     "buildingcontractoraddress": null,
@@ -17425,6 +17499,45 @@
     "geo_point_2d": {
       "lon": -123.1857478,
       "lat": 49.2356245
+    }
+  },
+  {
+    "permitnumber": "BP-2025-04659",
+    "permitnumbercreateddate": "2025-11-04",
+    "issuedate": "2026-02-04",
+    "permitelapseddays": 92,
+    "projectvalue": 45000.0,
+    "typeofwork": "Addition / Alteration",
+    "address": "125 E 4TH AVENUE, Vancouver, BC",
+    "projectdescription": "Field Review - Addition / Alteration - Interior alterations to provide tenant improvements including new partition walls and doors for this existing office in this existing 2 storey manufacturing and office building on site\n\nScope of work to remove interior walls and to install secure partitions & doors.\n\nSchedule A, B Arch, C-B, C-A provided by James Brown, Architect, 403-990-0771, jbrown@zeidler.com",
+    "permitcategory": "Renovation - Commercial/ Mixed Use - Lower Complexity",
+    "applicant": "Rosanne Visser",
+    "applicantaddress": "125 East 4th Ave, 2nd floor\r\n Vancouver, BC  V5T1G4",
+    "propertyuse": [
+      "Office Uses"
+    ],
+    "specificusecategory": [
+      "Not Applicable"
+    ],
+    "buildingcontractor": "CDC Construction Ltd",
+    "buildingcontractoraddress": "16 W 4TH AV  \r\nUnit 300\r\nVancouver, BC  V5Y 1G3",
+    "issueyear": "2026",
+    "geolocalarea": "Mount Pleasant",
+    "geom": {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -123.1021866,
+          49.2675865
+        ],
+        "type": "Point"
+      },
+      "properties": {}
+    },
+    "yearmonth": "2026-02",
+    "geo_point_2d": {
+      "lon": -123.1021866,
+      "lat": 49.2675865
     }
   },
   {
@@ -18578,8 +18691,8 @@
       "Service Uses"
     ],
     "specificusecategory": [
-      "Restaurant - Class 1",
       "Barber Shop or Beauty Salon",
+      "Restaurant - Class 1",
       "Retail Store"
     ],
     "buildingcontractor": "MWL Demolition Ltd",
@@ -19292,8 +19405,8 @@
       "Service Uses"
     ],
     "specificusecategory": [
-      "Fitness Centre - Class 1",
       "Restaurant - Class 1",
+      "Fitness Centre - Class 1",
       "Retail Store"
     ],
     "buildingcontractor": null,
@@ -34317,10 +34430,10 @@
       "Retail Uses"
     ],
     "specificusecategory": [
-      "Mixed-Use Residential Building",
       "Multiple Dwelling",
-      "Parking Garage",
-      "Not Applicable"
+      "Mixed-Use Residential Building",
+      "Not Applicable",
+      "Parking Garage"
     ],
     "buildingcontractor": "Heatherbrae Builders Co Ltd",
     "buildingcontractoraddress": null,
@@ -39103,8 +39216,8 @@
       "Service Uses"
     ],
     "specificusecategory": [
-      "Gasoline Station - Full Serve",
-      "Motor Vehicle Repair Shop"
+      "Motor Vehicle Repair Shop",
+      "Gasoline Station - Full Serve"
     ],
     "buildingcontractor": "Milestone Environmental Contracting Inc",
     "buildingcontractoraddress": "9440 202 St  \r\nUnit 306\r\nLangley, BC  V1M 4A6",
@@ -55734,8 +55847,8 @@
       "Service Uses"
     ],
     "specificusecategory": [
-      "Beauty and Wellness Centre",
       "Fitness Centre - Class 2",
+      "Beauty and Wellness Centre",
       "Retail Store"
     ],
     "buildingcontractor": null,
@@ -60982,16 +61095,16 @@
       "Wholesale Uses"
     ],
     "specificusecategory": [
-      "Animal Clinic",
       "Food or Beverage Prod Mfg-Class A",
-      "Artist Studio - Class A",
+      "Animal Clinic",
       "General Office",
-      "Chemical or Chem Prod Mfg-Class B",
+      "Artist Studio - Class A",
       "Laboratory",
-      "Production or Rehearsal Studio",
+      "Chemical or Chem Prod Mfg-Class B",
       "Print Shop",
-      "Storage Warehouse",
+      "Production or Rehearsal Studio",
       "Workshop",
+      "Storage Warehouse",
       "Wholesaling - Class A",
       "Wholesaling - Class B"
     ],
@@ -61228,8 +61341,8 @@
       "Wholesale Uses"
     ],
     "specificusecategory": [
-      "Wholesaling - Class A",
-      "General Office"
+      "General Office",
+      "Wholesaling - Class A"
     ],
     "buildingcontractor": "Matra Construction Inc",
     "buildingcontractoraddress": null,
@@ -62624,10 +62737,10 @@
     "permitnumbercreateddate": "2026-06-11",
     "issuedate": "2026-10-16",
     "permitelapseddays": 127,
-    "projectvalue": 28524767.0,
+    "projectvalue": 30805400.0,
     "typeofwork": "New Building",
     "address": "5282 GRANVILLE STREET, Vancouver, BC",
-    "projectdescription": "Certified Professional Program - New Building - To construct a 6-storey residential building (124 dwelling units) consisting of:\n  1st to 5th storeys - dwelling units\n  6th storey (rooftop) - indoor & outdoor amenities\n\nall over 1 level of underground parking accessed from the lane.\n\nNotes:\n1. This permit has been reviewed under the provisions of VBBL 2025.\n2. A radio antenna system is required.\n\nSTAGED CONSTRUCTION\nSTAGE I: Excavation & Shoring; Foundation up to Grade (S.Yoo)\nISSUED: Oct. 16, 2026\n\nREVISION I: Revisions to Foundation Drawings related to DPMA DP-2026-00827 - In review\n\nSTAGE II: Full Construction - In review",
+    "projectdescription": "Certified Professional Program - New Building - To construct a 6-storey residential building (137 dwelling units) consisting of:\n  1st to 5th storeys - dwelling units\n  6th storey - dwelling units; indoor & outdoor amenities\n\nall over 1 level of underground parking accessed from the lane.\n\nNotes:\n1. This permit has been reviewed under the provisions of VBBL 2025.\n2. A radio antenna system is required.\n\nSTAGED CONSTRUCTION\nSTAGE I: Excavation & Shoring; Foundation up to Grade (S.Yoo)\nISSUED: Oct. 16, 2026\n\nREVISION I: Revisions to Foundation Drawings related to DPMA DP-2026-00827 - In review\n\nSTAGE II: Full Construction - In review",
     "permitcategory": null,
     "applicant": "John Buscemi DBA: GHL Consultants Ltd",
     "applicantaddress": "700 West Pender Suite 800\r\nVancouver , BC  V6C 1G8",
@@ -69466,8 +69579,8 @@
       "Transportation and Storage Uses"
     ],
     "specificusecategory": [
-      "Not Applicable",
       "General Office",
+      "Not Applicable",
       "Storage Warehouse"
     ],
     "buildingcontractor": "Marino General Contracting Ltd",
@@ -75850,7 +75963,7 @@
     "projectdescription": "Direct to Inspections - Addition / Alteration - #805 - 1383 Marinaside Crescent\n\nInterior alterations to provide residential improvement to an existing dwelling unit at #805 - 1383 Marinaside Crescent on the eighth floor of this existing multiple dwelling building on the site.\n\nThis permit does not include the review of any heat pump equipment. Separate mechanical and electrical permits required for any proposed heat pumps.\n\nOkay for DTI per A. Best",
     "permitcategory": "Renovation - Residential - Lower Complexity",
     "applicant": "Michael Elliston DBA: Hammerhead Consulting Inc.",
-    "applicantaddress": "2023 W 36th Ave \r\nVancouver, BC  V6M 1L1",
+    "applicantaddress": "1383 Marinaside Crescent #805\r\nVancouver, BC  V6Z 2W9",
     "propertyuse": [
       "Dwelling Uses"
     ],
@@ -78423,7 +78536,7 @@
     "projectvalue": 510000.0,
     "typeofwork": "Addition / Alteration",
     "address": "510 BURRARD STREET, Vancouver, BC V6C 3A8",
-    "projectdescription": "Field Review - Addition / Alteration - #230 - 2nd Floor\n\nInterior alterations to provide tenant improvements to this existing general office on the 2nd floor (#230) of this existing commercial building on site.\n\nScope of work:  Construct new interior walls, doors to create private offices, meeting rooms, staff area, limited millwork, electrical, plumbing and sprinkler work to suit.\n\nREVISION #1:  New inset suite door, flip kitchenette to accomodate new suite door, minor mechanical and electrical work. Increase of $10,000 in project cost. - Nov 26/26 - LLL\n\nLetters of Assurance submitted: \\t\\t\n  Schedule A and Architectural Schedule B by Michael McNaught, Architect, AIBC., 604.724.7602\\t\\t\n  Electrical Schedule B by Tianxiang Xu, P.Eng., 604.844.5147\\t\\t\n  Mechanical Schedule B by James Y.P. Lee, P.Eng., 778.231.5278\\t\\t\n\nBuilding Sprinklered – Separate sprinkler permit required for proposed sprinkler work.\n\nEnergy checklist is currently no longer required with your Building Permit (BP) application. Some supporting documents are still required at BP stage, specifically Envelope and HVAC, if applicable. Service Water Heating and Lighting supporting documents, if applicable, must be submitted with your related trades permits (e.g. electrical and plumbing).",
+    "projectdescription": "Field Review - Addition / Alteration - #230 - 2nd Floor\n\nInterior alterations to provide tenant improvements to this existing general office on the 2nd floor (#230) of this existing commercial building on site.\n\nScope of work:  Construct new interior walls, doors to create private offices, meeting rooms, staff area, limited millwork, electrical, plumbing and sprinkler work to suit.\n\nREVISION #1:  New inset suite door, flip kitchenette to accomodate new suite door, minor mechanical and electrical work. Increase of $10,000 in project cost. Change in PEng (Electrical) to Bernard Legare, 604.844-5150 - Nov 26/26 - LLL\n\nLetters of Assurance submitted: \\t\\t\n  Schedule A and Architectural Schedule B by Michael McNaught, Architect, AIBC., 604.724.7602\\t\\t\n  Electrical Schedule B by Tianxiang Xu, P.Eng., 604.844.5147\\t\\t\n  Mechanical Schedule B by James Y.P. Lee, P.Eng., 778.231.5278\\t\\t\n\nBuilding Sprinklered – Separate sprinkler permit required for proposed sprinkler work.\n\nEnergy checklist is currently no longer required with your Building Permit (BP) application. Some supporting documents are still required at BP stage, specifically Envelope and HVAC, if applicable. Service Water Heating and Lighting supporting documents, if applicable, must be submitted with your related trades permits (e.g. electrical and plumbing).",
     "permitcategory": "Renovation - Commercial/ Mixed Use - Lower Complexity",
     "applicant": "Michael McNaught DBA: m squared Architecture Inc.",
     "applicantaddress": "#106-2893 W. 41st Avenue\r\nVancouver, BC  V6N 3C5",
@@ -82739,8 +82852,8 @@
       "Service Uses"
     ],
     "specificusecategory": [
-      "Gasoline Station - Full Serve",
       "Gasoline Station - Split Island",
+      "Gasoline Station - Full Serve",
       "Motor Vehicle Repair Shop"
     ],
     "buildingcontractor": "Keller Construction Ltd",
@@ -83386,6 +83499,45 @@
     "geo_point_2d": {
       "lon": -123.0564573,
       "lat": 49.2806488
+    }
+  },
+  {
+    "permitnumber": "BP-2026-03342",
+    "permitnumbercreateddate": "2026-10-08",
+    "issuedate": "2026-11-27",
+    "permitelapseddays": 50,
+    "projectvalue": 50000.0,
+    "typeofwork": "Addition / Alteration",
+    "address": "2978 W 34TH AVENUE, Vancouver, BC V6N 2J8",
+    "projectdescription": "Field Review - Addition / Alteration - 2978 W 34th\n\nExterior alterations to provide residential improvement at 2978 W 34th Ave. for this existing single detached house on the site.\n\nOkay for Field Review as per Allyson B. - Oct 6th, 2026\n\nNOTES:\n(1) Contractor to have a valid Vancouver Business License or Intermunicipal Business License",
+    "permitcategory": "Renovation - Residential - Lower Complexity",
+    "applicant": "Constance Nikiforova DBA: Designer",
+    "applicantaddress": "215-22 East Royal Ave \r\nNew Westminster , BC  V3L 0H1",
+    "propertyuse": [
+      "Dwelling Uses"
+    ],
+    "specificusecategory": [
+      "Single Detached House"
+    ],
+    "buildingcontractor": null,
+    "buildingcontractoraddress": null,
+    "issueyear": "2026",
+    "geolocalarea": "Dunbar-Southlands",
+    "geom": {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -123.1722892,
+          49.2411003
+        ],
+        "type": "Point"
+      },
+      "properties": {}
+    },
+    "yearmonth": "2026-11",
+    "geo_point_2d": {
+      "lon": -123.1722892,
+      "lat": 49.2411003
     }
   },
   {
@@ -85044,8 +85196,8 @@
       "Service Uses"
     ],
     "specificusecategory": [
-      "Restaurant - Class 1",
       "General Office",
+      "Restaurant - Class 1",
       "School - University or College"
     ],
     "buildingcontractor": null,
@@ -86554,6 +86706,45 @@
     }
   },
   {
+    "permitnumber": "BP-2026-03669",
+    "permitnumbercreateddate": "2026-11-05",
+    "issuedate": "2026-11-27",
+    "permitelapseddays": 22,
+    "projectvalue": 6000.0,
+    "typeofwork": "Addition / Alteration",
+    "address": "1199 W PENDER STREET, Vancouver, BC V6E 2R1",
+    "projectdescription": "Field Review - Addition / Alteration - #810 - 8th Floor\n\nInterior alterations to provide improvements to this existing general office on the 8th floor (#810) of this existing commercial building on site.\n\nScope of work:  Demo select interior partitions and millwork,  infill short wall.\n\nBuilding Sprinklered – Building inspector to determine on site if a separate sprinkler permit is required.\n\nEnergy checklist is currently no longer required with your Building Permit (BP) application. Some supporting documents are still required at BP stage, specifically Envelope and HVAC, if applicable. Service Water Heating and Lighting supporting documents, if applicable, must be submitted with your related trades permits (e.g. electrical and plumbing).",
+    "permitcategory": "Renovation - Commercial/ Mixed Use - Lower Complexity",
+    "applicant": "Mario Botero DBA: QualiFast Contracting Ltd",
+    "applicantaddress": "3848 Pandora St\r\nBurnaby, BC  V5C 2A5",
+    "propertyuse": [
+      "Office Uses"
+    ],
+    "specificusecategory": [
+      "General Office"
+    ],
+    "buildingcontractor": "Qualifast Contracting",
+    "buildingcontractoraddress": null,
+    "issueyear": "2026",
+    "geolocalarea": "Downtown",
+    "geom": {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -123.1229423,
+          49.288471
+        ],
+        "type": "Point"
+      },
+      "properties": {}
+    },
+    "yearmonth": "2026-11",
+    "geo_point_2d": {
+      "lon": -123.1229423,
+      "lat": 49.288471
+    }
+  },
+  {
     "permitnumber": "BP-2026-03675",
     "permitnumbercreateddate": "2026-11-06",
     "issuedate": "2026-11-10",
@@ -87019,6 +87210,45 @@
     "geo_point_2d": {
       "lon": -123.1442527,
       "lat": 49.2906129
+    }
+  },
+  {
+    "permitnumber": "BP-2026-03832",
+    "permitnumbercreateddate": "2026-11-20",
+    "issuedate": "2026-11-27",
+    "permitelapseddays": 7,
+    "projectvalue": 5000.0,
+    "typeofwork": "Addition / Alteration",
+    "address": "3328 FRASER STREET, Vancouver, BC",
+    "projectdescription": "Field Review - Addition / Alteration - 3328 FRASER ST\n\nInterior alterations to provide tenant improvements and a change of use and major occupancy from Retail (Group E) to low occupant load Social Services Centre (Group D) on the ground floor of this existing commercial building on this site. \n\nOk for Field Review per Miller K November 20, 2026\n\nRelated Permits:\nDP-2026-00790",
+    "permitcategory": "Renovation - Commercial/ Mixed Use - Lower Complexity",
+    "applicant": "Jane Campbell",
+    "applicantaddress": "#305 - 224 East 13th Avenue\r\nVancouver, BC  V5T 2K4",
+    "propertyuse": [
+      "Institutional Uses"
+    ],
+    "specificusecategory": [
+      "Social Service Centre"
+    ],
+    "buildingcontractor": null,
+    "buildingcontractoraddress": null,
+    "issueyear": "2026",
+    "geolocalarea": "Kensington-Cedar Cottage",
+    "geom": {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -123.0898405,
+          49.2551644
+        ],
+        "type": "Point"
+      },
+      "properties": {}
+    },
+    "yearmonth": "2026-11",
+    "geo_point_2d": {
+      "lon": -123.0898405,
+      "lat": 49.2551644
     }
   },
   {
@@ -94862,8 +95092,8 @@
       "Service Uses"
     ],
     "specificusecategory": [
-      "Liquor Store",
-      "Restaurant - Class 1"
+      "Restaurant - Class 1",
+      "Liquor Store"
     ],
     "buildingcontractor": null,
     "buildingcontractoraddress": null,
@@ -96646,8 +96876,8 @@
       "Office Uses"
     ],
     "specificusecategory": [
-      "Apartment",
-      "General Office"
+      "General Office",
+      "Apartment"
     ],
     "buildingcontractor": null,
     "buildingcontractoraddress": null,
@@ -100162,8 +100392,8 @@
       "Service Uses"
     ],
     "specificusecategory": [
-      "Restaurant - Class 1",
-      "Retail Store"
+      "Retail Store",
+      "Restaurant - Class 1"
     ],
     "buildingcontractor": null,
     "buildingcontractoraddress": null,
@@ -104698,8 +104928,8 @@
       "Dwelling Uses"
     ],
     "specificusecategory": [
-      "Lock -off Unit",
-      "Duplex"
+      "Duplex",
+      "Lock -off Unit"
     ],
     "buildingcontractor": "361179 BC Ltd",
     "buildingcontractoraddress": null,
@@ -106405,8 +106635,8 @@
       "Retail Uses"
     ],
     "specificusecategory": [
-      "Multiple Dwelling",
-      "Retail Store"
+      "Retail Store",
+      "Multiple Dwelling"
     ],
     "buildingcontractor": null,
     "buildingcontractoraddress": null,
@@ -111054,8 +111284,8 @@
       "Office Uses"
     ],
     "specificusecategory": [
-      "General Office",
-      "Food or Beverage Prod Mfg-class B"
+      "Food or Beverage Prod Mfg-class B",
+      "General Office"
     ],
     "buildingcontractor": "Fusion Project Management Ltd",
     "buildingcontractoraddress": "850 W HASTINGS ST  \r\nUnit 800\r\nVancouver, BC  V6C 1E1",
@@ -112500,8 +112730,8 @@
       "Dwelling Uses"
     ],
     "specificusecategory": [
-      "Duplex",
-      "Lock -off Unit"
+      "Lock -off Unit",
+      "Duplex"
     ],
     "buildingcontractor": "Vandwell Developments Inc",
     "buildingcontractoraddress": "303 E 40TH AV  \r\nVancouver, BC  V5W 1M1",
@@ -114803,8 +115033,8 @@
       "Service Uses"
     ],
     "specificusecategory": [
-      "Financial Institution",
       "Barber Shop or Beauty Salon",
+      "Financial Institution",
       "Restaurant - Class 1"
     ],
     "buildingcontractor": null,
@@ -116328,8 +116558,8 @@
       "Transportation and Storage Uses"
     ],
     "specificusecategory": [
-      "General Office",
       "Not Applicable",
+      "General Office",
       "Storage Warehouse"
     ],
     "buildingcontractor": null,
@@ -116712,7 +116942,7 @@
     "projectvalue": 857250.0,
     "typeofwork": "New Building",
     "address": "557 RUPERT STREET, Vancouver, BC V5K 4K6",
-    "projectdescription": "Low Density Housing - New Building - 2FD + 2SS\n\nTo construct a 2 storey + basement duplex + (2) secondary suite located in the Basement ($857,250.00) with a detached accessory building (garage) at the rear providing 2 parking spaces, having vehicular access from the lane.\n\n1.\\tMechanical unit proposed – Exterior component located in rear yard; Interior component located in crawl space\n2.\\tCovenant registered: CB2950611 to CB2950612; \n3.\\tSchedule B: (Md. Shahidul Alam) P.Eng (6046537475) Structural\n4.\\tSchedule B: (KIN LING KENNY PAK) P.Eng (604-421-3288) Geotechnical\n5.\\tHPO: Residential Builder- (MOHAR CONSTRUCTION LTD.)\n\nNote: This is a 2-storey building pursuant to the Zoning and Development By-Law\n\nRev#1: Note: The entire building, INCLUDING THE ATTACHED GARAGE, to be sprinklered to NFPA 13D as per VBBL 3.2.5.12.(3)(d).\n\nNote: As shown by an asterisk (*) on the building permit floor plans and/or elevations, opening protection is required where applicable in accordance with Articles 9.9.4.4., 9.9.4.5., and/or 9.9.4.6., and shall be provided in conformance with Sentence 9.9.4.3.(4) of the 2025 Vancouver Building By-law.\n\n\nAddress Information:\nFRONT/WEST UNIT\n#1- 557 Rupert St - Principal Dwelling Unit (1st - 2nd floor)\n#2- 557 Rupert St - Secondary Suite (basement)\n\nBACK/EAST UNIT \n#1- 555 Rupert St - Principal Dwelling Unit (1st - 2nd floor)\n#2- 555 Rupert St - Secondary Suite (basement)\n\nAddress and suite numbers assigned as per approved plans for Fire and Emergency response. The address numbers are to be posted on the building to be visible from the street and the suite numbers are to be posted at the suite entries in accordance with the Building By-law prior to final inspection.\n\n***This permit is issued under the 2025 Vancouver Building By-law #14343 effective September 15, 2025.***",
+    "projectdescription": "Low Density Housing - New Building - 2FD + 2SS\n\nTo construct a 2 storey + basement duplex + (2) secondary suite located in the Basement ($857,250.00) with a detached accessory building (garage) at the rear providing 2 parking spaces, having vehicular access from the lane.\n\n1.\\tMechanical unit proposed – Exterior component located in rear yard; Interior component located in crawl space\n2.\\tCovenant registered: CB2950611 to CB2950612; \n3.\\tSchedule B: (Md. Shahidul Alam) P.Eng (6046537475) Structural\n4.\\tSchedule B: (KIN LING KENNY PAK) P.Eng (604-421-3288) Geotechnical\n5.\\tHPO: Residential Builder- (MOHAR CONSTRUCTION LTD.)\n\nNote: This is a 2-storey building pursuant to the Zoning and Development By-Law\n\nRev#1: Note: The entire building to be sprinklered to NFPA 13D as per VBBL 3.2.5.12.(3)(d).\n\nNote: As shown by an asterisk (*) on the building permit floor plans and/or elevations, opening protection is required where applicable in accordance with Articles 9.9.4.4., 9.9.4.5., and/or 9.9.4.6., and shall be provided in conformance with Sentence 9.9.4.3.(4) of the 2025 Vancouver Building By-law.\n\n\nAddress Information:\nFRONT/WEST UNIT\n#1- 557 Rupert St - Principal Dwelling Unit (1st - 2nd floor)\n#2- 557 Rupert St - Secondary Suite (basement)\n\nBACK/EAST UNIT \n#1- 555 Rupert St - Principal Dwelling Unit (1st - 2nd floor)\n#2- 555 Rupert St - Secondary Suite (basement)\n\nAddress and suite numbers assigned as per approved plans for Fire and Emergency response. The address numbers are to be posted on the building to be visible from the street and the suite numbers are to be posted at the suite entries in accordance with the Building By-law prior to final inspection.\n\n***This permit is issued under the 2025 Vancouver Building By-law #14343 effective September 15, 2025.***",
     "permitcategory": "New Build - Low Density Housing",
     "applicant": "Christophe Vaissade",
     "applicantaddress": "1933 Yukon Ave\r\nPort Coquitlam, BC  V3C 0G5",
@@ -131554,8 +131784,8 @@
       "Service Uses"
     ],
     "specificusecategory": [
-      "Restaurant - Class 1",
-      "General Office"
+      "General Office",
+      "Restaurant - Class 1"
     ],
     "buildingcontractor": "Reotech Construction Ltd",
     "buildingcontractoraddress": "1550 Hartley Av  \r\nUnit 108\r\nCoquitlam, BC  V3K 7A1",
@@ -136571,6 +136801,45 @@
     }
   },
   {
+    "permitnumber": "DB-2026-02383",
+    "permitnumbercreateddate": "2026-07-15",
+    "issuedate": "2026-11-27",
+    "permitelapseddays": 135,
+    "projectvalue": 40000.0,
+    "typeofwork": "Demolition / Deconstruction",
+    "address": "2621 KITCHENER STREET, Vancouver, BC V5K 3C9",
+    "projectdescription": "Low Density Housing - Demolition / Deconstruction - To demolish this existing single detached house (1940)(40,000.00) on this site (declared non rental)\n\nThis demolition permit also permits abatement work to be completed to WorkSafe standards.\n\nRelated permit(s): DP-2026-00582, BP-2026-02381, and BP-2026-02382\n\n•\\tThis permit is subject to the Green Demolition Bylaw (11023). Pre-1950 homes require recycling of a minimum 75 percent of non-hazardous construction materials, and pre-1940 homes with character will require a minimum 90% recycling of non-hazardous construction materials. In addition, pre-1910 homes or pre-1950 heritage listed homes, require deconstruction and salvage of a minimum of three metric tonnes of wood.\n\n***This permit is issued under the 2025 Vancouver Building By-law #14343 effective September 15, 2025.***\n\nQP: BCQP Environmental Inc.  (Peter Vanbakel )",
+    "permitcategory": null,
+    "applicant": "Vipul Pachchigar",
+    "applicantaddress": "610-4370 Dominion Street \r\nBurnbay , BC  V5G4L7",
+    "propertyuse": [
+      "Dwelling Uses"
+    ],
+    "specificusecategory": [
+      "Single Detached House"
+    ],
+    "buildingcontractor": "Mainline Excavation Ltd",
+    "buildingcontractoraddress": "13133 - 71A Avenue\r\nSurrey, BC  V3W 2R8",
+    "issueyear": "2026",
+    "geolocalarea": "Hastings-Sunrise",
+    "geom": {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -123.0514201,
+          49.2725527
+        ],
+        "type": "Point"
+      },
+      "properties": {}
+    },
+    "yearmonth": "2026-11",
+    "geo_point_2d": {
+      "lon": -123.0514201,
+      "lat": 49.2725527
+    }
+  },
+  {
     "permitnumber": "DB-2026-02384",
     "permitnumbercreateddate": "2026-07-15",
     "issuedate": "2026-11-09",
@@ -138406,8 +138675,8 @@
   {
     "permitnumber": "DB-2026-02548",
     "permitnumbercreateddate": "2026-07-28",
-    "issuedate": "2026-08-12",
-    "permitelapseddays": 15,
+    "issuedate": "2026-09-10",
+    "permitelapseddays": 44,
     "projectvalue": 100.0,
     "typeofwork": "Addition / Alteration",
     "address": "2496 E 11TH AVENUE, Vancouver, BC V5M 2B4",
@@ -138436,7 +138705,7 @@
       },
       "properties": {}
     },
-    "yearmonth": "2026-08",
+    "yearmonth": "2026-09",
     "geo_point_2d": {
       "lon": -123.0549629,
       "lat": 49.2598225
@@ -139415,6 +139684,45 @@
     "geo_point_2d": {
       "lon": -123.1879837,
       "lat": 49.2329356
+    }
+  },
+  {
+    "permitnumber": "DB-2026-02660",
+    "permitnumbercreateddate": "2026-08-10",
+    "issuedate": "2026-11-27",
+    "permitelapseddays": 109,
+    "projectvalue": 535000.0,
+    "typeofwork": "New Building",
+    "address": "7475 WEST BOULEVARD #3, Vancouver, BC",
+    "projectdescription": "Low Density Housing - New Building - To construct a 2 storey laneway house building ($535,000) with no proposed parking.\n\nNote: The entire building to be sprinklered to NFPA 13D \nNote: This is a 2 storey building pursuant to the Zoning & Development By-law.\n\n1.\\tHeat Pump – Exterior component located west of LWH, Interior component located on main floor\n2.\\tSchedule B: (A. Ahmed) P.Eng (604.579.0110) Structural\n3.\\tSchedule B: (J. E. G. Phillips) P.Eng (604.716.8881) Geotechnical\n4.\\tHPO: Residential Builder- Smallworks Studios and Laneway Housing Inc\n\nAddress Information:\nBuilding 2\n#3-7475 W Boulevard - Laneway House (2.0 storeys)\n\nAddress and suite numbers assigned as per approved plans for Fire and Emergency response. The address number is to be posted on the building to be visible from the street and the suite numbers are to be posted at the suite entries in accordance with the Building By-law prior to final inspection.\n\nNEW R1-1 BYLAW \n\n***This permit is issued under the 2025 Vancouver Building By-law #14343 effective September 15, 2025.***",
+    "permitcategory": "New Build - Standalone Laneway",
+    "applicant": "Tiana Alaei",
+    "applicantaddress": "220-1639 W 2nd Avenue\r\nVancouver, BC  V6J 1H3",
+    "propertyuse": [
+      "Dwelling Uses"
+    ],
+    "specificusecategory": [
+      "Laneway House"
+    ],
+    "buildingcontractor": "Smallworks Studio and Laneway Housing Inc",
+    "buildingcontractoraddress": null,
+    "issueyear": "2026",
+    "geolocalarea": "Kerrisdale",
+    "geom": {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -123.1497288,
+          49.2174107
+        ],
+        "type": "Point"
+      },
+      "properties": {}
+    },
+    "yearmonth": "2026-11",
+    "geo_point_2d": {
+      "lon": -123.1497288,
+      "lat": 49.2174107
     }
   },
   {
@@ -142553,7 +142861,7 @@
     "projectvalue": 40000.0,
     "typeofwork": "Demolition / Deconstruction",
     "address": "64 W 14TH AVENUE, Vancouver, BC V5Y 1W6",
-    "projectdescription": "Low Density Housing - Demolition / Deconstruction - To demolish this existing single detached house (1926)(40,000.00) on this site (declared non rental).\n\nThis demolition permit also permits abatement work to be completed to WorkSafe standards.\n\nRelated permit(s): DB-2026-03154\n\n***This permit is issued under the 2025 Vancouver Building By-law #14343 effective September 15, 2025.***\n\n•\\tThis permit is subject to the Green Demolition Bylaw (11023). Pre-1950 homes require recycling of a minimum 75 percent of non-hazardous construction materials, and pre-1940 homes with character will require a minimum 90% recycling of non-hazardous construction materials. In addition, pre-1910 homes or pre-1950 heritage listed homes, require deconstruction and salvage of a minimum of three metric tonnes of wood.\n\nQP: COAST BC HAZMAT INSPECTIONS INC (BARAA HABASH)",
+    "projectdescription": "Low Density Housing - Demolition / Deconstruction - To demolish this existing single detached house (1926)(40,000.00) on this site (declared non rental).\n\nThis demolition permit also permits abatement work to be completed to WorkSafe standards.\n\nRelated permit(s): DB-2026-03154\n\nDemo Contractor : JMS DEMO AND LANDSCAPING LTD - AMRITPAL SINGH  (604.404.4343)   \n\n***This permit is issued under the 2025 Vancouver Building By-law #14343 effective September 15, 2025.***\n\n•\\tThis permit is subject to the Green Demolition Bylaw (11023). Pre-1950 homes require recycling of a minimum 75 percent of non-hazardous construction materials, and pre-1940 homes with character will require a minimum 90% recycling of non-hazardous construction materials. In addition, pre-1910 homes or pre-1950 heritage listed homes, require deconstruction and salvage of a minimum of three metric tonnes of wood.\n\nQP: COAST BC HAZMAT INSPECTIONS INC (BARAA HABASH)",
     "permitcategory": null,
     "applicant": "VictorEric Design Group Ltd.",
     "applicantaddress": "#-220-3410 LOUGHEED HIGHWAY\r\nVANCOUVER, BC  V5M 2A4",
@@ -142563,8 +142871,8 @@
     "specificusecategory": [
       "Single Detached House"
     ],
-    "buildingcontractor": "Medallion Homes Inc",
-    "buildingcontractoraddress": "7695 ASH ST  \r\nVancouver, BC  V6P 3L2",
+    "buildingcontractor": "JMS DEMO AND LANDSCAPING LTD.",
+    "buildingcontractoraddress": "8181 CHESTER ST  \r\nUnit 903\r\nVancouver, BC  V5X 0J9",
     "issueyear": "2026",
     "geolocalarea": "Mount Pleasant",
     "geom": {
